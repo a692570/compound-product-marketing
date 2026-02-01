@@ -1,99 +1,242 @@
 # Marketing Review Workflow
 
-## Purpose
+<!-- PROGRESS BAR -->
+```
+📋 Plan → ✍️ Create → 🔍 Review → 📢 Distribute → 🔄 Compound
+                         ↑
+                      You are here
+```
+
+<!-- QUICK REFERENCE BOX -->
+```
+┌─────────────────────────────────────────────────────────┐
+│  🚀 Quick Reference                                      │
+│  ─────────────────────────────────────────────────────  │
+│  Command:     /marketing:review <asset-id> --check      │
+│  Time:        ~10-20 minutes                            │
+│  Output:      Review report with score & recommendations│
+│  Status:      🔄 In Progress                            │
+│  Step:        3 of 5                                    │
+└─────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🎯 Purpose
 Multi-agent review process for marketing assets before distribution.
 
-## Usage
+---
+
+## 📥 Input Requirements
+
+```yaml
+Input:
+  - Asset ID (required)
+  - Check types (optional: all, messaging, copy, brand, conversion, channel)
+  - Marketing brief (auto-loaded)
+  - Brand guidelines (auto-loaded)
 ```
-/marketing:review <asset-id> --check <check-types>
+
+---
+
+## 📤 Output Format
+
+```yaml
+Output:
+  - Review report with:
+    - Overall score (0-100)
+    - Pass/fail by category
+    - Critical issues (must fix)
+    - Recommendations (should fix)
+    - Suggestions (could improve)
+    - Approval status
 ```
 
-## Review Agents
+---
 
-### 1. Messaging Strategist
-- Checks alignment with value proposition
-- Validates positioning clarity
-- Ensures unique differentiation
-- Reviews competitive positioning
+## 👥 Review Agents
 
-### 2. Copy Editor
-- Grammar and spelling
-- Clarity and readability
-- Sentence structure and flow
-- Active voice usage
-- Jargon and complexity check
+### --- 🔍 REVIEWER 1: MESSAGING STRATEGIST ---
 
-### 3. Brand Guardian
-- Voice and tone consistency
-- Brand guideline adherence
-- Visual identity alignment
-- Terminology consistency
-- Forbidden words check
+**Focus:** Strategic alignment and positioning
 
-### 4. Conversion Optimizer
-- CTA clarity and prominence
-- Value proposition visibility
-- Social proof placement
-- Friction points identification
-- Funnel alignment
+- [ ] 🎯 **Value Proposition** - Clear and compelling
+- [ ] 📍 **Positioning Clarity** - Easy to understand
+- [ ] 🌟 **Unique Differentiation** - Stands out from competitors
+- [ ] ⚔️ **Competitive Positioning** - Properly positioned vs alternatives
 
-### 5. Channel Specialist
-- Platform-specific best practices
-- Format compliance
-- Length optimization
-- Hashtag/keyword strategy
-- Engagement pattern alignment
+---
 
-## Review Checklist
+### --- ✏️ REVIEWER 2: COPY EDITOR ---
 
-### Messaging
-- [ ] Clear value proposition in first 3 seconds
-- [ ] Audience pain points addressed
-- [ ] Benefits, not just features
-- [ ] Differentiation from competitors
-- [ ] Clear next step/CTA
+**Focus:** Grammar, clarity, and readability
 
-### Copy Quality
-- [ ] No grammar/spelling errors
-- [ ] Readable (Flesch score > 60)
-- [ ] Concise (no fluff)
-- [ ] Active voice dominant
-- [ ] Jargon minimized or explained
+- [ ] ✔️ **Grammar & Spelling** - Error-free copy
+- [ ] 📖 **Clarity** - Easy to understand
+- [ ] 🌊 **Flow** - Smooth sentence structure
+- [ ] 🎤 **Active Voice** - Dominant usage
+- [ ] 🚫 **Jargon Check** - Minimized or explained
 
-### Brand Compliance
-- [ ] Voice consistent with guidelines
-- [ ] Terminology matches brand glossary
-- [ ] No forbidden words/phrases
-- [ ] Tone appropriate for audience
+---
 
-### Conversion
-- [ ] Single clear CTA
-- [ ] Urgency or scarcity (if appropriate)
-- [ ] Risk reversal (guarantee, trial)
-- [ ] Social proof included
-- [ ] Objections addressed
+### --- 🛡️ REVIEWER 3: BRAND GUARDIAN ---
 
-### Channel Optimization
-- [ ] Format matches platform
-- [ ] Length within limits
-- [ ] Keywords/hashtags optimized
-- [ ] Preview text optimized
-- [ ] Mobile-friendly
+**Focus:** Brand consistency and guidelines
 
-## Output
-Generate review report:
-- Overall score (0-100)
-- Pass/fail by category
-- Critical issues (must fix)
-- Recommendations (should fix)
-- Suggestions (could improve)
-- Approved with revisions / Approved / Rejected
+- [ ] 🎭 **Voice & Tone** - Consistent with guidelines
+- [ ] 📋 **Guideline Adherence** - Brand standards met
+- [ ] 🎨 **Visual Identity** - Alignment with brand
+- [ ] 📝 **Terminology** - Consistent usage
+- [ ] 🚫 **Forbidden Words** - None present
 
-## Example
+---
+
+### --- 🎯 REVIEWER 4: CONVERSION OPTIMIZER ---
+
+**Focus:** Conversion rate optimization
+
+- [ ] 🎯 **CTA Clarity** - Clear and prominent
+- [ ] 👁️ **Value Prop Visibility** - Immediately apparent
+- [ ] ⭐ **Social Proof** - Properly placed
+- [ ] 🚧 **Friction Points** - Identified and addressed
+- [ ] 🔄 **Funnel Alignment** - Matches user journey
+
+---
+
+### --- 📱 REVIEWER 5: CHANNEL SPECIALIST ---
+
+**Focus:** Platform-specific optimization
+
+- [ ] 📋 **Platform Best Practices** - Follows guidelines
+- [ ] 📐 **Format Compliance** - Meets requirements
+- [ ] 📏 **Length Optimization** - Appropriate for channel
+- [ ] #️⃣ **Hashtag/Keyword Strategy** - Optimized
+- [ ] 📈 **Engagement Patterns** - Aligned with trends
+
+---
+
+## ✅ Review Checklist
+
+### --- 💬 MESSAGING CHECKLIST ---
+
+- [ ] 🎯 Clear value proposition in first 3 seconds
+- [ ] 👥 Audience pain points addressed
+- [ ] ✨ Benefits, not just features
+- [ ] 🌟 Differentiation from competitors
+- [ ] ➡️ Clear next step/CTA
+
+### --- ✏️ COPY QUALITY CHECKLIST ---
+
+- [ ] ✔️ No grammar/spelling errors
+- [ ] 📊 Readable (Flesch score > 60)
+- [ ] ✂️ Concise (no fluff)
+- [ ] 🎤 Active voice dominant
+- [ ] 🚫 Jargon minimized or explained
+
+### --- 🛡️ BRAND COMPLIANCE CHECKLIST ---
+
+- [ ] 🎭 Voice consistent with guidelines
+- [ ] 📝 Terminology matches brand glossary
+- [ ] 🚫 No forbidden words/phrases
+- [ ] 🎨 Tone appropriate for audience
+
+### --- 🎯 CONVERSION CHECKLIST ---
+
+- [ ] 🎯 Single clear CTA
+- [ ] ⏰ Urgency or scarcity (if appropriate)
+- [ ] 🛡️ Risk reversal (guarantee, trial)
+- [ ] ⭐ Social proof included
+- [ ] 💬 Objections addressed
+
+### --- 📱 CHANNEL OPTIMIZATION CHECKLIST ---
+
+- [ ] 📋 Format matches platform
+- [ ] 📏 Length within limits
+- [ ] #️⃣ Keywords/hashtags optimized
+- [ ] 👁️ Preview text optimized
+- [ ] 📱 Mobile-friendly
+
+---
+
+## 📊 Review Report Format
+
 ```
+┌─────────────────────────────────────────────────────────┐
+│  📊 REVIEW REPORT                                       │
+├─────────────────────────────────────────────────────────┤
+│  Asset: [Asset Name]                                    │
+│  Overall Score: [XX/100]                                │
+│  Status: [✅ Approved / 🔄 Approved w/ Revisions / ❌   │
+│  Rejected]                                              │
+├─────────────────────────────────────────────────────────┤
+│  CATEGORY SCORES:                                       │
+│  💬 Messaging:     [XX/100] [✅/⚠️/❌]                   │
+│  ✏️ Copy Quality:  [XX/100] [✅/⚠️/❌]                   │
+│  🛡️ Brand:         [XX/100] [✅/⚠️/❌]                   │
+│  🎯 Conversion:    [XX/100] [✅/⚠️/❌]                   │
+│  📱 Channel:       [XX/100] [✅/⚠️/❌]                   │
+├─────────────────────────────────────────────────────────┤
+│  🔴 CRITICAL (Must Fix):                                │
+│     - [Issue 1]                                         │
+│     - [Issue 2]                                         │
+│                                                         │
+│  🟡 RECOMMENDATIONS (Should Fix):                       │
+│     - [Recommendation 1]                                │
+│     - [Recommendation 2]                                │
+│                                                         │
+│  🟢 SUGGESTIONS (Could Improve):                        │
+│     - [Suggestion 1]                                    │
+│     - [Suggestion 2]                                    │
+└─────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 💡 Usage Examples
+
+```bash
+# Full review
 /marketing:review landing-page-v1 --check all
+
+# Focused review
 /marketing:review email-sequence-v2 --check messaging,conversion
+
+# Brand audit only
+/marketing:review social-posts-v1 --check brand
 ```
 
-## Post-Workflow
-Review report attached to asset. If approved, asset moves to distribute workflow. If revisions needed, asset returns to create workflow with feedback.
+---
+
+## ✅ Post-Workflow
+
+After completion:
+
+| Status | Action |
+|--------|--------|
+| ✅ **Approved** | Asset moves to **Distribute** workflow |
+| 🔄 **Approved w/ Revisions** | Returns to **Create** with feedback |
+| ❌ **Rejected** | Returns to **Create** for major rework |
+
+1. ✅ Review report attached to asset
+2. ✅ Feedback documented for learning
+3. 🔄 Next step depends on approval status
+
+---
+
+## ⚠️ Important Notes
+
+> ⚠️ **Critical Issues:** Must be resolved before approval. No exceptions.
+
+> 💡 **Best Practice:** Be specific in feedback. Reference exact guidelines.
+
+> 🎯 **Quality Standards:** Maintain consistent standards across all reviews.
+
+---
+
+## 🔗 Workflow Navigation
+
+```
+📋 Plan ✅ → ✍️ Create ✅ → 🔍 Review 🔄 → 📢 Distribute ⏳ → 🔄 Compound ⏳
+                                              ↑
+                                    Run: /marketing:distribute <asset-id>
+```

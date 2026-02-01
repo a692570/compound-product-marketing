@@ -1,114 +1,249 @@
 # Marketing Distribute Workflow
 
-## Purpose
+<!-- PROGRESS BAR -->
+```
+📋 Plan → ✍️ Create → 🔍 Review → 📢 Distribute → 🔄 Compound
+                                   ↑
+                                You are here
+```
+
+<!-- QUICK REFERENCE BOX -->
+```
+┌─────────────────────────────────────────────────────────┐
+│  🚀 Quick Reference                                      │
+│  ─────────────────────────────────────────────────────  │
+│  Command:     /marketing:distribute <asset-id>          │
+│  Time:        ~15-25 minutes                            │
+│  Output:      Distribution plan + deployed content      │
+│  Status:      🔄 In Progress                            │
+│  Step:        4 of 5                                    │
+└─────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🎯 Purpose
 Optimize assets for specific channels and coordinate deployment.
 
-## Usage
+---
+
+## 📥 Input Requirements
+
+```yaml
+Input:
+  - Asset ID (required)
+  - Channel list (required)
+  - Approved asset from Review workflow
+  - Channel strategy from Plan workflow
+  - Tracking requirements
 ```
-/marketing:distribute <asset-id> --channels <channel-list>
+
+---
+
+## 📤 Output Format
+
+```yaml
+Output:
+  - Channel-specific asset versions
+  - Publishing schedule
+  - Tracking setup (UTMs, pixels)
+  - Engagement monitoring plan
+  - Budget allocation (if paid)
+  - Success metrics by channel
 ```
 
-## Supported Channels
+---
 
-### Owned Channels
-- `website` - Landing pages, blog, product pages
-- `email` - Newsletters, sequences, transactional
-- `blog` - Company blog, Medium, Substack
-- `community` - Discord, Slack, forums
-- `docs` - Documentation, README, help center
+## 📢 Supported Channels
 
-### Social Channels
-- `twitter` - Posts, threads, polls
-- `linkedin` - Posts, articles, newsletters
-- `facebook` - Posts, stories, groups
-- `instagram` - Posts, stories, reels
-- `tiktok` - Short-form video
-- `youtube` - Long-form video, shorts
+### --- 🏠 OWNED CHANNELS ---
 
-### Paid Channels
-- `google-ads` - Search, display, YouTube
-- `meta-ads` - Facebook, Instagram
-- `linkedin-ads` - Sponsored content, messages
-- `twitter-ads` - Promoted tweets
-- `reddit-ads` - Subreddit targeting
-- `programmatic` - Display networks
+| Channel | Description | Priority |
+|---------|-------------|----------|
+| 🌐 `website` | Landing pages, blog, product pages | High |
+| 📧 `email` | Newsletters, sequences, transactional | High |
+| 📝 `blog` | Company blog, Medium, Substack | Medium |
+| 👥 `community` | Discord, Slack, forums | Medium |
+| 📚 `docs` | Documentation, README, help center | Low |
 
-### Partner Channels
-- `pr` - Press releases, media outreach
-- `influencer` - Creator partnerships
-- `affiliate` - Partner promotions
-- `integration` - Partner co-marketing
+### --- 📱 SOCIAL CHANNELS ---
 
-## Workflow Steps
+| Channel | Description | Best For |
+|---------|-------------|----------|
+| 🐦 `twitter` | Posts, threads, polls | B2B, tech |
+| 💼 `linkedin` | Posts, articles, newsletters | B2B, professional |
+| 📘 `facebook` | Posts, stories, groups | B2C, broad |
+| 📸 `instagram` | Posts, stories, reels | Visual, B2C |
+| 🎵 `tiktok` | Short-form video | Gen Z, viral |
+| 📺 `youtube` | Long-form video, shorts | Educational |
 
-### 1. Channel Analysis
-- Review channel-specific requirements
-- Check audience overlap with target
-- Assess channel performance history
-- Identify optimal posting times
-- Review competitive presence
+### --- 💰 PAID CHANNELS ---
 
-### 2. Asset Adaptation
-- Resize/reformat for each channel
-- Optimize copy length
-- Adjust CTAs for platform
-- Create platform-specific variations
-- Generate required creatives (images, thumbnails)
+| Channel | Description | Targeting |
+|---------|-------------|-----------|
+| 🔍 `google-ads` | Search, display, YouTube | Intent-based |
+| 👥 `meta-ads` | Facebook, Instagram | Demographic |
+| 💼 `linkedin-ads` | Sponsored content, messages | Professional |
+| 🐦 `twitter-ads` | Promoted tweets | Interest-based |
+| 🔴 `reddit-ads` | Subreddit targeting | Niche |
+| 🌐 `programmatic` | Display networks | Retargeting |
 
-### 3. Scheduling
-- Determine optimal timing
-- Sequence multi-channel rollout
-- Account for time zones
-- Plan for engagement monitoring
-- Set up tracking URLs
+### --- 🤝 PARTNER CHANNELS ---
 
-### 4. Deployment
-- Prepare publishing checklist
-- Set up A/B tests if applicable
-- Configure tracking and analytics
-- Queue posts for publishing
-- Enable monitoring alerts
+| Channel | Description | Use Case |
+|---------|-------------|----------|
+| 📰 `pr` | Press releases, media outreach | Launch, news |
+| ⭐ `influencer` | Creator partnerships | Awareness |
+| 🤝 `affiliate` | Partner promotions | Performance |
+| 🔗 `integration` | Partner co-marketing | Ecosystem |
 
-## Channel Optimization Rules
+---
 
-### Twitter/X
-- Max 280 characters (or thread)
-- 2-3 hashtags max
-- Visuals increase engagement 35%
-- Best times: Tue-Thu 9am-11am
+## 📝 Workflow Steps
 
-### LinkedIn
-- Professional tone
-- 1300 character max for posts
-- Native video performs best
-- Best times: Tue-Thu 8am-10am
+### --- 📊 STEP 1/4: CHANNEL ANALYSIS ---
 
-### Email
-- Subject line: 40-50 characters
-- Preview text: 80-100 characters
-- Mobile-first design
-- Best times: Tue-Thu 10am-11am
+**Status:** 🔄 In Progress
 
-### Landing Pages
-- Load time < 3 seconds
-- Above-fold CTA
-- Mobile-responsive
-- Social proof visible
+Analyze channel requirements and opportunities:
 
-## Output
-Generate distribution plan:
-- Channel-specific asset versions
-- Publishing schedule
-- Tracking setup (UTMs, pixels)
-- Engagement monitoring plan
-- Budget allocation (if paid)
-- Success metrics by channel
+- [ ] 📋 **Review Requirements** - Channel-specific needs
+- [ ] 👥 **Audience Overlap** - Check target alignment
+- [ ] 📈 **Performance History** - Past channel data
+- [ ] ⏰ **Optimal Timing** - Best posting times
+- [ ] ⚔️ **Competitive Presence** - Market analysis
 
-## Example
+---
+
+### --- 🎨 STEP 2/4: ASSET ADAPTATION ---
+
+**Status:** ⏳ Pending
+
+Customize assets for each channel:
+
+- [ ] 📐 **Resize/Reformat** - Fit channel specs
+- [ ] ✂️ **Optimize Copy Length** - Platform-appropriate
+- [ ] 🎯 **Adjust CTAs** - Platform-specific actions
+- [ ] 🎨 **Create Variations** - Platform-optimized versions
+- [ ] 🖼️ **Generate Creatives** - Images, thumbnails, videos
+
+---
+
+### --- 📅 STEP 3/4: SCHEDULING ---
+
+**Status:** ⏳ Pending
+
+Plan deployment timeline:
+
+- [ ] ⏰ **Optimal Timing** - Best times for each channel
+- [ ] 🔄 **Sequence Rollout** - Multi-channel coordination
+- [ ] 🌍 **Time Zone Consideration** - Global audience
+- [ ] 👀 **Engagement Monitoring** - Watch plan
+- [ ] 🔗 **Tracking URLs** - UTM parameters setup
+
+---
+
+### --- 🚀 STEP 4/4: DEPLOYMENT ---
+
+**Status:** ⏳ Pending
+
+Execute distribution:
+
+- [ ] ✅ **Publishing Checklist** - Pre-flight verification
+- [ ] 🧪 **A/B Tests** - Set up if applicable
+- [ ] 📊 **Tracking Setup** - Analytics configuration
+- [ ] 📤 **Queue Posts** - Schedule for publishing
+- [ ] 🔔 **Monitoring Alerts** - Enable notifications
+
+---
+
+## 📋 Channel Optimization Rules
+
+### --- 🐦 TWITTER/X ---
+
+```yaml
+Twitter:
+  Max Length: 280 characters (or thread)
+  Hashtags: 2-3 max
+  Visuals: +35% engagement
+  Best Times: Tue-Thu 9am-11am
+  Status: ⏳ Pending
 ```
+
+### --- 💼 LINKEDIN ---
+
+```yaml
+LinkedIn:
+  Tone: Professional
+  Max Length: 1300 characters for posts
+  Format: Native video performs best
+  Best Times: Tue-Thu 8am-10am
+  Status: ⏳ Pending
+```
+
+### --- 📧 EMAIL ---
+
+```yaml
+Email:
+  Subject Line: 40-50 characters
+  Preview Text: 80-100 characters
+  Design: Mobile-first
+  Best Times: Tue-Thu 10am-11am
+  Status: ⏳ Pending
+```
+
+### --- 🌐 LANDING PAGES ---
+
+```yaml
+Landing Pages:
+  Load Time: < 3 seconds
+  CTA: Above-fold
+  Design: Mobile-responsive
+  Elements: Social proof visible
+  Status: ⏳ Pending
+```
+
+---
+
+## 💡 Usage Examples
+
+```bash
+# Multi-channel distribution
 /marketing:distribute feature-x-landing --channels website,email,linkedin,twitter
+
+# Content distribution
 /marketing:distribute case-study --channels blog,linkedin,email,pr
+
+# Social-only
+/marketing:distribute product-announcement --channels twitter,linkedin,facebook
 ```
 
-## Post-Workflow
-Deployment executed or queued. Assets and performance data feed into compound workflow.
+---
+
+## ✅ Post-Workflow
+
+After completion:
+1. ✅ Deployment executed or queued
+2. ✅ Tracking enabled for all channels
+3. ✅ Performance data feeds into **Compound** workflow
+4. 🔄 Next step: `/marketing:compound <campaign-id>`
+
+---
+
+## ⚠️ Important Notes
+
+> ⚠️ **Tracking:** Always set up tracking BEFORE deployment. No exceptions.
+
+> 💡 **Best Practice:** Optimize for each platform's unique characteristics.
+
+> 🎯 **Timing:** Coordinate timing for maximum cross-channel impact.
+
+---
+
+## 🔗 Workflow Navigation
+
+```
+📋 Plan ✅ → ✍️ Create ✅ → 🔍 Review ✅ → 📢 Distribute 🔄 → 🔄 Compound ⏳
+                                                            ↑
+                                                  Run: /marketing:compound <campaign-id>
+```

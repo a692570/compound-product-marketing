@@ -1,0 +1,78 @@
+{
+  "name": "compound-marketing",
+  "version": "1.0.0",
+  "description": "Compound marketing workflow plugin for Claude Code - Build marketing assets that compound in value over time through strategic planning, creation, review, and distribution cycles",
+  "author": {
+    "name": "Claude",
+    "email": "claude@anthropic.com"
+  },
+  "commands": [
+    {
+      "name": "/marketing:plan",
+      "description": "Strategic marketing planning - Define goals, audience, channels, and campaign architecture",
+      "entryPoint": "commands/plan.js"
+    },
+    {
+      "name": "/marketing:create",
+      "description": "Create marketing assets - Generate copy, visuals, and content using compound methodology",
+      "entryPoint": "commands/create.js"
+    },
+    {
+      "name": "/marketing:review",
+      "description": "Review and optimize - Quality assurance, A/B test recommendations, and improvement cycles",
+      "entryPoint": "commands/review.js"
+    },
+    {
+      "name": "/marketing:distribute",
+      "description": "Multi-channel distribution - Deploy assets across selected channels with optimization",
+      "entryPoint": "commands/distribute.js"
+    },
+    {
+      "name": "/marketing:compound",
+      "description": "Full compound cycle - Execute complete plan → create → review → distribute workflow",
+      "entryPoint": "commands/compound.js"
+    }
+  ],
+  "agents": [
+    {
+      "name": "strategist",
+      "role": "Marketing Strategy Architect",
+      "description": "Develops comprehensive marketing strategies, defines KPIs, and architects campaign frameworks",
+      "triggers": ["plan", "strategy", "campaign architecture", "goal setting"]
+    },
+    {
+      "name": "copywriter",
+      "role": "Content Creator",
+      "description": "Creates compelling copy, headlines, and content that converts across all formats",
+      "triggers": ["create", "write", "copy", "content", "headlines"]
+    },
+    {
+      "name": "reviewer",
+      "role": "Quality Assurance Specialist",
+      "description": "Reviews assets for quality, brand consistency, and optimization opportunities",
+      "triggers": ["review", "audit", "quality check", "optimize"]
+    },
+    {
+      "name": "analyst",
+      "role": "Performance Analyst",
+      "description": "Analyzes metrics, identifies trends, and provides data-driven recommendations",
+      "triggers": ["analyze", "metrics", "performance", "data", "KPIs"]
+    },
+    {
+      "name": "channel-specialist",
+      "role": "Distribution Expert",
+      "description": "Optimizes content for specific channels and manages multi-platform distribution",
+      "triggers": ["distribute", "channels", "publish", "deploy", "platforms"]
+    }
+  ],
+  "entryPoints": {
+    "plan": "commands/plan.js",
+    "create": "commands/create.js",
+    "review": "commands/review.js",
+    "distribute": "commands/distribute.js",
+    "compound": "commands/compound.js"
+  },
+  "dependencies": [],
+  "keywords": ["marketing", "compound", "strategy", "content", "distribution", "workflow"],
+  "license": "MIT"
+}

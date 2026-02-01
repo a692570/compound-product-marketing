@@ -1,0 +1,19 @@
+# Knowledge base content (user-specific)
+knowledge-base/campaigns/*
+knowledge-base/assets/*
+!knowledge-base/campaigns/.gitkeep
+!knowledge-base/assets/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
